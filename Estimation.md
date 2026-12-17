@@ -155,6 +155,11 @@
 
 ## Как смотреть план
 
-- Доска: https://github.com/users/assdffw/projects/1 — таблица с полями Estimate, Priority, Start date, Target date, Iteration.
-- Представления: «По оценке» (сортировка по Estimate), «Blocked Tasks», «Road Map», «Текущий спринт».
-- Метки задач соответствуют WBS (см. [WBS](WBS)).
+- Доска: https://github.com/users/assdffw/projects/1
+  - **View 2** — основная таблица: Title, Assignees, Status, Linked PRs, Sub-issues, Estimate, Priority, Start date, Target date, Iteration.
+  - **View 3** — «По оценке»: таблица, сортировка по Estimate.
+  - **View 4** — «Blocked Tasks»: таблица с фильтром `label:blocked` (8 задач, ожидающих предшественников).
+  - **View 5** — «Road Map»: лента по датам Start/Target.
+  - **View 6** — «Текущий спринт»: board.
+- Ограничение UI GitHub Projects: переименовать виды не удалось (меню View отдаёт ошибку загрузки), поэтому виды называются View 3…View 6 — сопоставление выше. Поля Iteration и даты Start/Target в проекте заполнены не полностью (пикер итераций не открывается, даты внесены только у #1) — полный план итераций и дат приведён выше, в разделах «Итерации» и «Даты».
+- Задачи с зависимостями помечены меткой `blocked`; метки задач соответствуют WBS (см. [WBS](WBS)).
