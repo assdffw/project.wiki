@@ -12,6 +12,7 @@ StudyCards — учебный веб-сервис для создания и п�
 - [Non-functional-requirements](Non-functional-requirements) — нефункциональные требования по группам.
 - [Architecture](Architecture) — HLD-архитектура и компонентная диаграмма.
 - [WBS](WBS) — структурная декомпозиция и бэклог проекта.
+- [Estimation](Estimation) — оценка задач (PERT), буфер, зависимости, критический путь и расписание.
 - [Team](Team) — состав команды, роли, RACI-матрица и обязанности.
 - [Development](Development) — жизненный цикл, процесс разработки, Scrum, Definition of Done и правила Kanban-доски.
 
