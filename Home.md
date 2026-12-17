@@ -8,6 +8,10 @@ StudyCards — учебный веб-сервис для создания и п�
 - [Evaluation](Evaluation) — оценка идей и выбор StudyCards.
 - [Concept](Concept) — концепция, устав и экономика проекта.
 - [Stakeholders](Stakeholders) — заинтересованные стороны.
+- [Requirements](Requirements) — функциональные требования и пользовательские сценарии.
+- [Non-functional-requirements](Non-functional-requirements) — нефункциональные требования по группам.
+- [Architecture](Architecture) — HLD-архитектура и компонентная диаграмма.
+- [WBS](WBS) — структурная декомпозиция и бэклог проекта.
 - [Team](Team) — состав команды, роли, RACI-матрица и обязанности.
 - [Development](Development) — жизненный цикл, процесс разработки, Scrum, Definition of Done и правила Kanban-доски.
 
